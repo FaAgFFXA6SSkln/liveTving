@@ -36,33 +36,7 @@ remove_titles = [
 # 여기에서 지정한 주소를 사용
 HARDCODED_URIS = {
     """
-    "SBS": [
-        "https://tistory1.daumcdn.net/tistory/2864460/skin/images/CATV_2_76142D8F1.m3u8"
-    ],
-    
-    "KBS1": [
-        "https://1tv.gscdn.kbs.co.kr/1tv_3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xdHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc1MTEwNTJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=VLf5Ajd49V7QQJsN-S1-UIZq0KJ7EjGiqyXzn0dmwbBe9FUepwqYjME848JTX5Qe36WHvFlsWiptkW7TnyaqJO~7CGDnEe-b22Wi3EdJuRcmDdksRz2vbkQvWbNhBsOT8jrhhcF84YdwERxzJREdQWCQGuSY-B9HIItS8uG7ydk0sbydZv2y47-H8i1Bjon1h8bdBiTVWHMIgB98BQE85yjG~SbPRVKE6i7qn~6qkQGvStiK~iLm8g5eMxDsEZZjtFVPhNCYtBaOirpoiAsCNp0cUAdZIXbX7DDtcx0C5uDzbEAtqbYKK6q~R7Glx2l~jebDS1jdHKo49W03gWlrQw__"
-    ],
 
-    "KBS2": [
-        "https://2tv.gscdn.kbs.co.kr/2tv_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ydHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc1MTEwODN9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=FyM1wpjduAMOil3GWcoG5SDKpetVNupH7inmfxS4jAp2BRat2XlzrPoUNf4WFxcr0ADrYkYQ-jDbXpOzAXfLXQGTxS~Y~YBli8ZgXOAtRqyDIV8zqsKVh5hg2lSVFPbOiS1Rp9Hg7BuZ4Ndqp46XOVEf1SuYgVMaGIUfGytkFY9oe5ado3rBVOWiPqPzdqNQys8ZBaeY0lSlcrGZmZ~SkEJzD2mhuA~ppCGPRAwLwI5w~Bji7jbzfYrq~A84EioRrWBKZxpAlXHTNngY3N5uwNjPJjlU48-P7-2rSPLiH2Zve75GYbsCQjsQhpHy1XQVvophV31XmxYIx0UNS8jBWQ__"
-    ],
-
-    "MBC": [
-        "https://tistory1.daumcdn.net/tistory/2864460/skin/images/CATV_3_2E9FD49B.m3u8"
-    ],
-
-    "JTBC": [
-        "https://tistory1.daumcdn.net/tistory/2864460/skin/images/CATV_51_5D021B6D.m3u8"
-    ],
-
-    "채널A": [
-        "https://tistory1.daumcdn.net/tistory/2864460/skin/images/CATV_52_12C896BD.m3u8"
-    ],
-
-    "TV CHOSUN": [
-        "https://tistory1.daumcdn.net/tistory/2864460/skin/images/CATV_53_8022E63C.m3u8"
-    ]
 """
 }
 
