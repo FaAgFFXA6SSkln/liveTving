@@ -1,737 +1,422 @@
 [
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/SBS.png",
     "name": "SBS",
     "title": "SBS",
-    "uris": [
-      "http://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MTk1NDYsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjE5MWU4NmUzLTM2YTQtNDkzNi1hM2FjLWUyODM4MWI3OTJjZSIsImlhdCI6MTc5ODYxMjM0Nn0.pM1Wsiq1Z5uFa_p7mXwgpQqXIXaQM5pF5hr1LMjm_24"
-    ]
+    "url": "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NzI2MjQsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjlhMDJkZDdiLWI2ZGUtNDI1OC1hMzA0LWMyZDI4MmVkMmRjOSIsImlhdCI6MTc5ODY2NTQyNH0.qu33RQjyAaIGSyTRUSO7jW16-SFfYtgXLvxuURyyFFs",
+    "source": "sbs"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/KBS2.png",
-    "name": "KBS2",
-    "title": "KBS2",
-    "uris": [
-      "https://2tv.gscdn.kbs.co.kr/2tv_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ydHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3ODUxMDd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=jv1lSNLW8vjJ0dLNGi6RaCBwfyHZo2PzhcHOXOCELC3~S7BUify-M-STcnagLe5x6yZ5S-PaIb3~22zzXCMeBbcFE8PKEb5LsMd12JJQu7e~wg7I1u2SJMKCpuhK2wX1Fta4EuX2mPcUoH1z1idmCoBNzVu94SqxQlhQOivJmmn3CAt86KeaD6gNZi1v1eDLVCZxIopTpcqvrFV7F8GO7Dy7LiVeFyPJQIcekNKRZmf51cRBGJJ-k4Q4JCuUlDpdrZMPWbMmSKeW-F-S31s7wuVWuejeHsXOnOexTasBi-Ws-Xp64PH3PYyq9JtbH4TlAIPXQ5qte6p1AdoOFI3PZg__"
-    ]
+    "name": "SBS PLUS",
+    "title": "SBS PLUS",
+    "url": "https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NzI2MjcsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI5ZGZmZWRkZi1kZWQzLTQ2MjYtOGFkMi1kNTliNWQ1ZGZlNjAiLCJpYXQiOjE3OTg2NjU0Mjd9.vcVI-DUQrHjuG1BRRzveW4nN-bEp1fZxROACpGCDQ98",
+    "source": "sbs"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/KBS1.png",
-    "name": "KBS1",
-    "title": "KBS1",
-    "uris": [
-      "https://1tv.gscdn.kbs.co.kr/1tv_3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xdHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3ODUxMDJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=B-vk6v5dx4TW0qeywmEHk2uq4yMQPWYxTeFiHHM7z9R5DqIkNb2nsqDm6KHrcZ3UO1rbVXUiG5cnaZdJ4aTTcyWGeMT3TQVuD-PRGHfOGjlOG2OmJBz1nB0E4Oz5sHKDr8VPu5UCgjyTcd6FuIHmklQgIRBP0wjw~I-LhBuAQUD6dzv1gDwUOVl60UBE-HA7iOV8bQ8tDWR8ZNgAz-WaB2WZ0PBAzv39mGz378a8w7sov5NGZXfyDXntltqoUz-SBYeRISlRKKiqyf0BdHpF8JtMHlGr4Sa1z7mKXsA6oYH-pyWtK7CFZ-LhdescsUwM4~P61Fy496nZdml0OdgTuA__"
-    ]
+    "name": "SBS FUN E",
+    "title": "SBS FUN E",
+    "url": "https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NzI2MjgsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6Ijk2NzY1Y2FlLThmZjEtNGNmMi05YjNkLWUwZDc4ZjYwMzQzOSIsImlhdCI6MTc5ODY2NTQyOH0.8Ar_gUH9q7jqCY_QlLSzGBQxS3IZ37bxXkaF9PNXRcg",
+    "source": "sbs"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/MBC.png",
-    "name": "MBC",
-    "title": "MBC",
-    "uris": [
-      "https://live.imnews.imbc.com/imnews/_definst_/live2.stream/playlist.m3u8?e=1798619546&h=c52e440c7a0fb0cf0171d94f21c36691"
-    ]
+    "name": "SBS GOLF",
+    "title": "SBS GOLF",
+    "url": "https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NzI2MzAsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI5ODEyNzljMC03OTJlLTRlM2QtOTc2Mi02ZjUzZGZkZGFkODkiLCJpYXQiOjE3OTg2NjU0MzB9.67oOTm9DtPUeN59utXBkKVeZqxlLTquQJMwDgZNZtcc",
+    "source": "sbs"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/EBS1.png",
-    "name": "EBS1",
-    "title": "EBS1",
-    "uris": [
-      "https://liveotu.ebs.co.kr/ebs1/onair.smil/chunklist_b2000000.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vbGl2ZW90dS5lYnMuY28ua3IvZWJzMS9vbmFpci5zbWlsLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTk2NzA4ODN9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiMC4wLjAuMC8wIn19fV19&Signature=hQC1i5mtM3TOU8oMOKjVmm123cHM-PoT4WS-njm~Mi9-Amk8mX24IJyByzgwRcivZrUmhTpKoK7sd8A6HCO9mqxVBboc6UzWKDZ7L9f1jWU3669thlpMik5i52Y78Mnhx3I8WEHaUb1GoWdsGQXyT85lMZc5XOYIodY4TteoUfU_&Key-Pair-Id=pub_liveotu.ebs.co.kr"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
+    "name": "SBS BIZ",
+    "title": "SBS BIZ",
+    "url": "https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NzI2MzEsInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIwZmI3OWFlZC1kMTJjLTRlOTMtOTNkNi01OTc0ZGJhZTgwODUiLCJpYXQiOjE3OTg2NjU0MzF9.YdeOJPRe2CI3mMwQptrTq6jdFO1s-N47Rs_jvStvwdE",
+    "source": "sbs"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/EBS2.png",
-    "name": "EBS2",
-    "title": "EBS2",
-    "uris": [
-      "https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "EBS PLUS1",
-    "title": "EBS PLUS1",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/EBS PLUS1.png",
-    "uris": [
-      "https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "EBS PLUS2",
-    "title": "EBS PLUS2",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/EBS PLUS2.png",
-    "uris": [
-      "https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/JTBC.png",
-    "name": "JTBC",
-    "title": "JTBC",
-    "uris": [
-      "https://jtbclive-cdn.jtbc.co.kr/newsapp/newsapp2500.stream/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHAqOi8vanRiY2xpdmUtY2RuLmp0YmMuY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODY0NjQxNX0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=HKR1pavM560EJvuktnz8JVYljqWJfbqutthZTeB4VGiByIvXoa-HatXjKryQvIm3-wVmO3ikJ-PxkcSJlrIWeY8Cu6oM31gvKB6LReCK-Puo9ahvvj~gUUkxEPYlHiDo~Gv72Hy0l7CF45jtnCNEgk6CAmUPQ1Grmf8CBZ9htI8_&Key-Pair-Id=pub_jtbclive-cdn.jtbc.co.kr"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/TV CHOSUN.png",
-    "name": "TV CHOSUN",
-    "title": "TV CHOSUN",
-    "uris": [
-      "https://onaircdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/MBN.png",
-    "name": "MBN",
-    "title": "MBN",
-    "uris": [
-      "https://hls-live.mbn.co.kr/mbn-on-air/1000k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODY5ODc0Nn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=RvvjmcsxTaeRVfU-WGoN5nDwOs6td5E6pUhIpY-9P2fM9wYw60~lOGZkz58GkNuMtCjAfyKxT6TaPe8tlmY~dDrJ9xYri3z6uH~A5YtPfOdkFIvASntd~7Za82rKW8aDUrV7kzRmAhKXKHVtXW7emT6JC3APS36~J89PHvupGs8_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/채널A.png",
-    "name": "채널A",
-    "title": "채널A",
-    "uris": [
-      "https://channelaid3.ichannela.com/atv3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwYXRoIjoiL2F0djMiLCJleHAiOjE3OTg2NzUyMTR9.1tai6E_7-zzNDAYOfgRHVxedJ0QHu4dUYNc6ocoabwo"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/tvN.png",
-    "name": "tvN",
-    "title": "tvN",
-    "uris": [
-      "https://test.760515.xyz/playlist/tvN-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/Mnet.png",
-    "name": "Mnet",
-    "title": "Mnet",
-    "uris": [
-      "https://test.760515.xyz/playlist/Mnet-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/YTN.png",
-    "name": "YTN",
-    "title": "YTN",
-    "uris": [
-      "https://test.760515.xyz/playlist/YTN-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/YTN2.png",
-    "name": "YTN2",
-    "title": "YTN2",
-    "uris": [
-      "https://test.760515.xyz/playlist/YTN2-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/YTN사이언스.png",
-    "name": "YTN사이언스",
-    "title": "YTN사이언스",
-    "uris": [
-      "https://test.760515.xyz/playlist/YTN%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/연합뉴스TV.png",
-    "name": "연합뉴스TV",
-    "title": "연합뉴스TV",
-    "uris": [
-      "https://test.760515.xyz/playlist/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4TV-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/JTBC2.png",
-    "name": "JTBC2",
-    "title": "JTBC2",
-    "uris": [
-      "https://test.760515.xyz/playlist/JTBC2-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/JTBC4.png",
-    "name": "JTBC4",
-    "title": "JTBC4",
-    "uris": [
-      "https://test.760515.xyz/playlist/JTBC4-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/tvN SHOW.png",
-    "name": "tvN SHOW",
-    "title": "tvN SHOW",
-    "uris": [
-      "https://test.760515.xyz/playlist/tvN%20SHOW-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/tvN DRAMA.png",
-    "name": "tvN DRAMA",
-    "title": "tvN DRAMA",
-    "uris": [
-      "https://test.760515.xyz/playlist/tvN%20DRAMA-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/tvN STORY.png",
-    "name": "tvN STORY",
-    "title": "tvN STORY",
-    "uris": [
-      "https://test.760515.xyz/playlist/tvN%20STORY-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/채널A플러스.png",
-    "name": "채널A플러스",
-    "title": "채널A플러스",
-    "uris": [
-      "https://test.760515.xyz/playlist/%EC%B1%84%EB%84%90A%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/TV CHOSUN 2.png",
-    "name": "TV CHOSUN 2",
-    "title": "TV CHOSUN 2",
-    "uris": [
-      "https://test.760515.xyz/playlist/TV%20CHOSUN%202-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/MBN 플러스.png",
-    "name": "MBN 플러스",
-    "title": "MBN 플러스",
-    "uris": [
-      "https://test.760515.xyz/playlist/MBN%20%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/LIFETIME.png",
-    "name": "LIFETIME",
-    "title": "LIFETIME",
-    "uris": [
-      "https://test.760515.xyz/playlist/LIFETIME-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/중화TV.png",
-    "name": "중화TV",
-    "title": "중화TV",
-    "uris": [
-      "https://test.760515.xyz/playlist/%EC%A4%91%ED%99%94TV-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/히스토리.png",
-    "name": "히스토리",
-    "title": "히스토리",
-    "uris": [
-      "https://test.760515.xyz/playlist/%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/국회방송(NATV).png",
-    "name": "국회방송(NATV)",
-    "title": "국회방송(NATV)",
-    "uris": [
-      "https://test.760515.xyz/playlist/%EA%B5%AD%ED%9A%8C%EB%B0%A9%EC%86%A1(NATV)-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/ANIBOX.png",
-    "name": "ANIBOX",
-    "title": "ANIBOX",
-    "uris": [
-      "https://test.760515.xyz/playlist/ANIBOX-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/애니맥스.png",
-    "name": "애니맥스",
-    "title": "애니맥스",
-    "uris": [
-      "https://test.760515.xyz/playlist/%EC%95%A0%EB%8B%88%EB%A7%A5%EC%8A%A4-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/투니버스.png",
-    "name": "투니버스",
-    "title": "투니버스",
-    "uris": [
-      "https://test.760515.xyz/playlist/%ED%88%AC%EB%8B%88%EB%B2%84%EC%8A%A4-playlist.m3u8"
-    ],
-    "headers": {
-      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
-    }
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/KBS드라마.png",
-    "name": "KBS드라마",
-    "title": "KBS드라마",
-    "uris": [
-      "https://kbsndrama.gscdn.kbs.co.kr/kbsndrama-01/kbsndrama-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuZHJhbWEuZ3NjZG4ua2JzLmNvLmtyL2tic25kcmFtYS0wMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzgzMjAyfX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=G9wTk0Btsbm9q2U02WiYNy6irkhbNJd7RP0G5cVz7PMLrdH1JyoSPXKIByoBv1sx4Z4W~PgZSlWZ-bNbz2goi5dcJF-tTFY0tK2oGYoJJQ2DUpLJsUqEIc5nuM~46WeftTr69EfiEP0u15E-bo2U8P7I5uvH-H~LWBpCXkqrp75a689gXBWZkclKuZApFWmvqwz1Zr007S59UqvzQRo7Se7cd~bIFBBQSjMRsuBldpnGmX5XFhW2n7WYEt6XXjvkGGoTCrVknkIPgYQcO8U4jjFWXqggR1k~YyHtpk7aedLMUV0MEnsJD~7UFGaxBodhKaqIcCLy3MFH3qimgqgoyw__"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/KBS조이.png",
-    "name": "KBS조이",
-    "title": "KBS조이",
-    "uris": [
-      "https://kbsnjoy.gscdn.kbs.co.kr/kbsnjoy-02/kbsnjoy-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuam95LmdzY2RuLmticy5jby5rci9rYnNuam95LTAyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3ODMyMDN9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=dpLl9HrKuYNZbJVrWkA1qGn4JBtz6CeWnx9qB4saxU5CgTZX1Vf49Vz-IeSEOvsUAgNu129zcjbpm8XQQldtHaqYHZJzxwIaYbvEwNIa0XmamIbC1ObzDSEqnM~SDQRtjKzioPt9AIbJM27NJX2CkpEv97reVklA3Ssxe1T9IeqfaWAyZ2EYb207WR11k8imDi36ddQVyQzc05blxSdkqJ5oD~~F94xCF2HBUOxeRdfGzhH25pQRt0RpPtkLS71jxosfXDqY4rBFi3KF6xEHpJzikOpWe9HeJJSvAE5p33TMVX~79SG6pe5XaaDGLeZGr7BqiX-XCk2yIUvevvFd~Q__"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/KBS키즈.png",
-    "name": "KBS키즈",
-    "title": "KBS키즈",
-    "uris": [
-      "https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNua2lkcy5nc2Nkbi5rYnMuY28ua3Iva2JzbmtpZHMtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc4NTEyM319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=ey8Tiv3SsaaRJP-msQjwdalUmNsfP7KuLpjuDTdfMa~W~fbbc94Y3ih0V9bpYmMkSHrH4bPEe9RfZ5GpyruUW~yN9QUAG~Ol9DfsEqnBY4ZwqlKwADdiomUmUdq~WYl0l24m9O5eNFR5yOISdSsOFBIuTLQuxh9427K-Akj-iLM9Qc2wAx~uhk60bET0jrExMnpAfPVBctYMnv2sGhvyYEVyEKqm~xUp2rTy0ONYXZ6tO47I-lJL8-Bkfi5A5csB3QeQDE4sf4BWFBKiMFqAH6mwI~YLHrg54MfsrvWHVy4fKNIfQr3ToO3-YizChZxrLbT1d6jbnq18ohjdsGbX9g__"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/KBS LIFE.png",
-    "name": "KBS LIFE",
-    "title": "KBS LIFE",
-    "uris": [
-      "https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc4NTExMH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=C27iNZALVGicYVnF4DHuIody52mC~pguQOrA0hm5Ui1ra21eUUzGpJKrXDIAIw7OzPLkEJlf04gIoa08IENZs9GYXPBrvbqHCraqaUU~3WEG5Nhomb2QeeDi8RC0q49DHEcf9m7UQLKKvi~7BNoaFjmvevZqyctISFmES6OTO9e5tPeSQDm0YQgcorap-YIESDSowgfMk2ZrAmtmpE6JgVDK9DW3he777q2ZbIcCdIUPip5So4SMdh8YNASkpUtE~09CVsRJXvF1NenOsD1GWMRoFfc3iJMmQ5pHI6QCg-jUws1KHurdWcJ4-foHolM1vnU1CUWSKje-yWztwMLOIQ__"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/KBS Story.png",
-    "name": "KBS Story",
-    "title": "KBS Story",
-    "uris": [
-      "https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc4NTA5M319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=TsZczQ3N0Lb0NOOlLVrcO9S3axodDT~A7jH7s4RVVkM7mFN81jwZMXemJc3bdHnyq4JPd5IjEjOvoj4-QgMjFaWSM1Cb44thNbDqpLcOhKP8MRluonoooXbA4Y2KW1kOVviCL7mx1fFA36hgpWYOVQWYJW~hPrDhBbqELPFt~Wn23aUMpEFqbOn7YR0295v9VaYr2Dn9Rp1fhXMS2RIExInT7J1~u7tsIniRVSb9bAWEuXzEkfVfxppwQ9jR71po2nB3R03B6q8Ci3FXi7zyzLiFtZpzGFNzsR4O8jss5kfdBtdqU6PQZFEj5p-f9OGbcZbrnbK~kpGY6Wsep~LNmw__"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/KBS WORLD.png",
-    "name": "KBS WORLD",
-    "title": "KBS WORLD",
-    "uris": [
-      "https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc4NTEyMn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=bt1Lz6ZCSmCLtbdlfY~uroDCeiEEznCjuOGcGTdQB7YoL3cxWk-~0Fcfyin1ImfqCQXehp-qnoT6nG0MvcSZX-ZUfGeNbOLeCtfeVQeuETB4wfVUasjplTcHSgmV-~unRmUnRlg9GjduBIYdAiiCT375HxGHayBtFv7w5Oo7K-2aUzGO6IPrkICMUyOGGN05dWzV~9JiMyQdWPsGXkJs87hzuMuXdsk1S0VDmQNAZL1QS3~W1FPC41DMjhWhlheXlghcxkVPADnOlv~27O6mRxxQ4mfQPQuSJjqXX5PFt-nk86BRw0CRA7M38r1wCXvMQ796rcHh~82dFgOktQA-rg__"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/KBS뉴스.png",
-    "name": "KBS뉴스",
-    "title": "KBS뉴스",
-    "uris": [
-      "https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzgzMTAyfX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=AuNbHImDcHojvSHrXjZUKFrfQVY~S4GxZ1eMnRMWsJ1ztV6HDuOWgKoNiGU2JD-iaL~2PDQ9~ecuAaAbtjgPLHpkjAExxFHXTBaOiyzDdBChWs~HOWM6dkwRi-tzeE2ICJsxVSbg9w7gJ7~G7Y6CwfMAhV7uEzWa6tLruAjPqhFxwOif1aTg~xVUuQTHIa1yoL~F5FocyjFZbY2U0Jk-GFdofvhy0PfDOsPRhhGkawxozTNDFZsMHlF3yBVt~vT8v9qM7FgHv3fMxA8RpOSxdHJ3hkEzPa5~fR3OUykQhUMMWe3p~KmuevUPD~zGqXWOJxIQBP65A~uDaky9m12TnQ__"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/SBS플러스.png",
-    "name": "SBS플러스",
-    "title": "SBS플러스",
-    "uris": [
-      "https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MTc2NDYsInBhdGgiOiIvc2JzcGx1czEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI1ODI4MGExMy03MDgxLTRjYTktOTRkZi05NmFlOGFhNjUxNDMiLCJpYXQiOjE3OTg2MTA0NDZ9.qH99_R7GvIjn6KvdXs0Ry7TFtr7UHFv-X4A3Ed7-m2k"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/SBS퍼니.png",
-    "name": "SBS퍼니",
-    "title": "SBS퍼니",
-    "uris": [
-      "https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MTc2NTMsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjNlZGEwYTg2LWM0OGMtNDg0Zi04ZThjLWMxOTFhMDk4Yzk4OCIsImlhdCI6MTc5ODYxMDQ1M30.IDy1BP6DhO-s9PvANKlsWsTMGypl66kBkQhwZpUkXxw"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/SBS LIFE.png",
     "name": "SBS LIFE",
     "title": "SBS LIFE",
-    "uris": [
-      "https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MTc2NTYsInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImVjODVkMjRhLTZhZWMtNDU3YS1iYjFmLTdiZDMwY2U3NzVlMiIsImlhdCI6MTc5ODYxMDQ1Nn0.DLwE3mo3252DxLqii8wlc1rpmMUUUg_Q2YRWeolg6I8"
-    ]
+    "url": "https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NzI2MzIsInBhdGgiOiIvc2JzZmlsMS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImVjOGI5OGY3LTQyMTAtNDNhYy04YTdkLWM5NGQ4Y2Q3MzY4OSIsImlhdCI6MTc5ODY2NTQzMn0.xUEAkSzLu0xeiu7LNtHlSlOp64sapwUboNGH3DK7Mao",
+    "source": "sbs"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/SBS골프.png",
-    "name": "SBS골프",
-    "title": "SBS골프",
-    "uris": [
-      "https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MTc2NjMsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJmM2MzODBlZC1lYmZiLTRlY2MtYTFhNi1lZmEyMjQxNzQ3NTQiLCJpYXQiOjE3OTg2MTA0NjN9.dPdwOdhaAhkMZaIjPy88RclAA4xctGO298BeI8TDH9c"
-    ]
+    "name": "SBS GOLF2",
+    "title": "SBS GOLF2",
+    "url": "https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NzI2MzMsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNmJlMTFkZDUtZTllOS00OWZmLWJjNTMtYjllNmViMTJkODBmIiwiaWF0IjoxNzk4NjY1NDMzfQ.Q2n2L0N4Pxw6Wc59FA2BJQYJeWZVWsaB5_Jy0nJ4Ekc",
+    "source": "sbs"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/SBS Golf2.png",
-    "name": "SBS Golf2",
-    "title": "SBS Golf2",
-    "uris": [
-      "https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MTc2NjYsInBhdGgiOiIvc2JzZ29sZjIxLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiZWNjODEwMGUtYTRkNi00NDk5LTk1ZDMtYTBiMDk4NDk5NDVkIiwiaWF0IjoxNzk4NjEwNDY2fQ.5g0adcFJ2Qqvo6TQSTDmp6-RIn8VjJywxO3Y85dO1FY"
-    ]
+    "name": "SBS NEWS",
+    "title": "SBS NEWS",
+    "url": "https://tvlive.sbs.co.kr/sbsch6news/sbsch6news0.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NzI2MzQsInBhdGgiOiIvc2JzY2g2bmV3czAuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJhYWMwZjk2MS1iZDRjLTRjMzktYTJkNC1hZDZhMjI5YjFlNTgiLCJpYXQiOjE3OTg2NjU0MzR9.IJPeRr8IduU_NSohg0eKVeyaHFSyzQ2tZJcnElV8ZAg",
+    "source": "sbs"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/SBS스포츠.png",
-    "name": "SBS스포츠",
-    "title": "SBS스포츠",
-    "uris": [
-      "https://tvlive.sbs.co.kr/sbsespn/sbsespn1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MTc2NTksInBhdGgiOiIvc2JzZXNwbjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJlOWM4YmQ1YS01N2FlLTRlZTYtYTdkMy02ZjFjMmJmNWIyZjAiLCJpYXQiOjE3OTg2MTA0NTl9.wIOVUIpOSwPdEANE8IiCPRnt4XHiTuQGlBdFonZxF2Y"
-    ]
+    "name": "KBS2",
+    "title": "KBS2",
+    "url": "https://sogne-live.tving.com/o2/v1/01a0a855bb341eb80e791db1d96034/01a0a855bea1153d78652fe2d08706/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3MzgsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.gRv6S4UqwcJq9GtURxnI_o7EGpkvRRVk1g4XHuecJzk&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P07877&ads.channel_code=C00710&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d0-8693-7d68-b546-25af327df001&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/SBS Biz.png",
+    "name": "KBS1",
+    "title": "KBS1",
+    "url": "https://sogne-live.tving.com/o2/v1/01a0a8531d5c1eb80e791db1d96030/01a0a85320b41eb80e791db1d96033/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NjIsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.ZA3ADhei4bOgn4lerbBSa-ildbJ3UqqDhCiYmjBPxYU&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P10638&ads.channel_code=C00709&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d0-e420-7c34-a043-0764696a1447&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "MBC",
+    "title": "MBC",
+    "url": "https://sogne-live.tving.com/v1/ssai/session/01a1e2a5712d153d78652f860f8247/o2/v1/019b07fc4c12153d7865286682f0d3/019b07fca9701eb80e79295b4c7664/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NjQsInJlcyI6Ii92MS8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.1ofdl7QJkSshIUaDCoJNoe1Bw-8MXpxP_DesiIL96kQ&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P09042&ads.channel_code=C00711&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d0-ea13-7b9f-b7aa-d9f9744b2e1b&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "EBS1",
+    "title": "EBS1",
+    "url": "https://sogne-live.tving.com/o2/v1/019dd8dcc9101eb80e7925af014fba/019dd8dd4784153d7865157cdbfbd5/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NjUsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.YDAw-GSoaP2jwHguqryzkmyTjTxdZogvmFfsr5uNtsE&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P21097&ads.channel_code=C00772&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d0-f069-7ab2-bd71-b1977d39e1a5&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "YTN",
+    "title": "YTN",
+    "url": "https://sogne-live.tving.com/o2/v1/019db80595b1153d7865047a0ccd/019db8091f9d153d7865047a0cd0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NjcsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.grUYN5tFPsSdMJF6Zevu7GrYLpTS-HoyO_1v9Ng0wJo&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001756095&ads.channel_code=C00593&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d0-f684-7aae-8321-6c9d71380930&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "JTBC",
+    "title": "JTBC",
+    "url": "https://sogne-live.tving.com/o2/v1/019db87e92691eb80e7942932b5bd/019db87f02501eb80e7942932b5c0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NjksInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.YtLO06XJR0vMRSx23HYP6N8Mn5zaUkBQRFJIPyvPGmg&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001634632&ads.channel_code=C01582&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d0-fcbb-7720-bb29-8ef2bf7e344c&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "TV CHOSUN",
+    "title": "TV CHOSUN",
+    "url": "https://sogne-live.tving.com/o2/v1/019db8e33fa3153d7865047a0cd4/019dd8d81815153d7865157cdbfbd4/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NzAsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.1-cx9tFmhyLKmQTzm1F4YxuMr44ajY58hN2YRojnj-E&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001045039&ads.channel_code=C01581&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-0114-7d39-9aa2-21b12b7c7227&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "MBN",
+    "title": "MBN",
+    "url": "https://sogne-live.tving.com/o2/v1/019d8a6c2db1153d786553381d0f4/019dd8e5a2ec1eb80e7925af014fc1/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NzEsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.TYBmxfIxF4hc1Q5RLDhWBe2D5NCM9hQ7lXTqdj9E-Og&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P000058704&ads.channel_code=C00708&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-0766-73f1-9308-98fbbd236d2c&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "채널A",
+    "title": "채널A",
+    "url": "https://sogne-live.tving.com/v1/ssai/session/01a1e2a5712d153d78652f860f8247/o2/v1/019ed8854c2c1eb80e79cd7979dc2/019ed88d352d153d78653cb4bf7bdc/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NzMsInJlcyI6Ii92MS8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.U3-STpZlWg9y7KSXqZPwlJLEdAZrK3KVQB5Qqzo5l-A&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001766522&ads.channel_code=C01583&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-0d89-7487-80f4-4b810fc6cd2b&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "tvN",
+    "title": "tvN",
+    "url": "https://sogne-live.tving.com/o2/v1/019d66a3e87f153d786553381d0df/019d66a48657153d786553381d0e2/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NzQsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.Gik_-9sjdMCR6i_Rfn8QEN9J7baAITT7pIpMCxRts4s&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001781020&ads.channel_code=C00551&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0300&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-13b3-7781-b845-257992f75173&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "Mnet",
+    "title": "Mnet",
+    "url": "https://sogne-live.tving.com/o2/v1/019d66afd810153d786553381d0e3/019d719c3005153d786553381d0f0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NzYsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9._azv0LR-OD31KAzlYJRpzCexAvb7RfBRunywDXzOsOo&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001790056&ads.channel_code=C00579&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-1944-7e82-8f1c-878d7fa181cd&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "KBS 1박 2일",
+    "title": "KBS 1박 2일",
+    "url": "https://sogne-live.tving.com/o2/v1/0198f4a7bda61eb80e7929b1a2cc6a/0198f4ab51f7153d786529a7c80512/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NzcsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.faIKEpJl_web7rHCQhrU2LHgglyvZdVwx-fCVaU1NBw&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001779607&ads.channel_code=C52381&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-1e9f-7c1d-aa51-75a56ec311f4&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "연합뉴스TV",
+    "title": "연합뉴스TV",
+    "url": "https://sogne-live.tving.com/o2/v1/019dd8deb9f5153d7865157cdbfbd6/019dd8df3d75153d7865157cdbfbd9/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3NzksInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.X5f4aCVnhRoQEpNBlX3YRoQ1iwH1TlGcnUp1XcYMIQs&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001609766&ads.channel_code=C01723&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-2497-7394-8fd6-fb4f6a67c368&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "tvN STORY",
+    "title": "tvN STORY",
+    "url": "https://sogne-live.tving.com/o2/v1/019d6bc0c1ac153d786553381d0e9/019d6bc4668b153d786553381d0ec/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3ODAsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.Rc63KEvWPYvbjN6-Ge2PpQjF5xin2lsR4bNcsKdK-vI&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001785607&ads.channel_code=C51258&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-2afb-7f28-9590-9f7b3e8caa50&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "KBS 역사저널 그날",
+    "title": "KBS 역사저널 그날",
+    "url": "https://sogne-live.tving.com/o2/v1/0198f4a48be31eb80e7929b1a2cc67/0198f4ab783e153d786529a7c80513/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3ODIsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.IDJLkwq9nqLt0ulbIbnITMmLPfD463kA7vReRBVAOMQ&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001781080&ads.channel_code=C52366&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-318e-7e12-a956-e24b9bf6d971&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "tvN DRAMA",
+    "title": "tvN DRAMA",
+    "url": "https://sogne-live.tving.com/o2/v1/019d663b5fa81eb80e796d9bd9ca6/019d6643c8aa153d786553381d0d3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3ODQsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.CEc5pqCcEGMVbYQaPC5YHe0y8MwUPL1makyMgxN85FQ&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001248346&ads.channel_code=C01143&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-37e8-78ab-8717-2c5a878bc233&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "투니버스",
+    "title": "투니버스",
+    "url": "https://sogne-live.tving.com/o2/v1/019d6672d75d153d786553381d0d8/019d66738cb41eb80e796d9bd9cad/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3ODUsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.oBiz113bp70qXDpiqKD9OsbKae7lzqhM_Vdk_F_hn30&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001782770&ads.channel_code=C06941&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0200&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-3e52-73bb-9781-99056de21f47&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "채널A NEWS",
+    "title": "채널A NEWS",
+    "url": "https://sogne-live.tving.com/o2/v1/019ece26d9491eb80e79cd7979dbe/019ece2bef81153d78653cb4bf7bd8/playlsit.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3ODcsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.hvm6LLhlh7UbuYuSglraWjce7TpGCCvK7RTbr5OynQY&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001789558&ads.channel_code=C52470&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-4457-728f-bff8-3d830327640d&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "KBS 주말드라마 명작",
+    "title": "KBS 주말드라마 명작",
+    "url": "https://sogne-live.tving.com/o2/v1/0198f4a4443c1eb80e7929b1a2cc61/0198f4ac18951eb80e7929b1a2cc6d/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3ODgsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.ZIQr9SeFkLw-9PcOzi_hfkSXE9mD0RIROt-XFlT0AMU&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001781073&ads.channel_code=C52368&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-48d4-7239-bc9e-ab2b24c964db&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "TV CHOSUN NEWS24",
+    "title": "TV CHOSUN NEWS24",
+    "url": "https://sogne-live.tving.com/o2/v1/019b8c8a1f9b153d78653848a01245/019b8cabbff41eb80e793969b6c956/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3OTAsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.wE0POp9z0qedNmmcMYAY92tgwK16YOaFJb2C87zLoBk&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P000724039&ads.channel_code=C52302&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-4f86-7212-8208-34de3cef7881&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "채널A플러스",
+    "title": "채널A플러스",
+    "url": "https://sogne-live.tving.com/v1/ssai/session/01a1e2a5712d153d78652f860f8247/o2/v1/019ed904d9651eb80e79cd7979dc5/019ed90583cd153d78653cb4bf7bdd/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3OTEsInJlcyI6Ii92MS8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.4KasWnoxwOo8rx3EuMC8kUXRpVvPX3stboL4o6-Ykcg&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001781384&ads.channel_code=C17141&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-5615-7e1f-95d7-b99068860a50&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "MBC 뉴스",
+    "title": "MBC 뉴스",
+    "url": "https://sogne-live.tving.com/o2/v1/019a4debcc8e1eb80e792df3018fa3/019a4df27b531eb80e792df3018fa6/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3OTQsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.-xqME7v9-Q44rtGXB6ipAgschXbEkkWS-JsmROyr-y8&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P09042&ads.channel_code=C52389&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-5fed-7f90-8ac5-0c8c44375373&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "ANIBOX",
+    "title": "ANIBOX",
+    "url": "https://sogne-live.tving.com/o2/v1/019dd8ef15b31eb80e7925af014fca/019dd8ef8adc1eb80e7925af014fcd/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3OTYsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.EICYp2DEO4WbO92BD9BkvTNHCjseksoFJXdLXyB5udo&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001762957&ads.channel_code=C05441&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0200&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-671d-7c2a-a3c9-4b3eb19c1499&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "tvN SHOW",
+    "title": "tvN SHOW",
+    "url": "https://sogne-live.tving.com/o2/v1/019d663468df153d786553381d0cf/019d663eb5471eb80e796d9bd9cac/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3OTcsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.Zg4PZV0s8d28mUttTaStCcjG64OdJrEfH_6gayYJITU&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P000567862&ads.channel_code=C01141&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0300&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-6d48-7c4e-92f9-123bdfa61c58&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "KBS 인간극장",
+    "title": "KBS 인간극장",
+    "url": "https://sogne-live.tving.com/o2/v1/0198f4a3fe421eb80e7929b1a2cc5e/0198f4ae2dc81eb80e7929b1a2cc6f/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU3OTksInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.Cct9_QrEqn8iPy8lDD8IXal_RXfappcxnFTRZ52eAkQ&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001781081&ads.channel_code=C52365&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-73b1-78bd-ba47-e17545260410&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "애니맥스",
+    "title": "애니맥스",
+    "url": "https://sogne-live.tving.com/o2/v1/019dd8e9cdf51eb80e7925af014fc2/019dd8ea6ac81eb80e7925af014fc5/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MDEsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.x6jhaqHrEKWMHMCgixEyfl4OeGU9AdsId41GgWKXHlY&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P000224612&ads.channel_code=C04042&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-79fd-79be-a83b-06ee3146e11d&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "애니플러스",
+    "title": "애니플러스",
+    "url": "https://sogne-live.tving.com/o2/v1/019dd8e090841eb80e7925af014fbd/019dd8e1306f1eb80e7925af014fc0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MDMsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.CLmobGIRFXVt89iGQScVyAPVM5fJBrOXKrlwRGWl2mo&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001639853&ads.channel_code=C00901&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0300&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-82ca-7277-bc49-a120fe3cccce&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "KBS 사극",
+    "title": "KBS 사극",
+    "url": "https://sogne-live.tving.com/o2/v1/0198f4a4646c1eb80e7929b1a2cc64/0198f4abc883153d786529a7c80514/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MDUsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.wSePzDS18zwMq0MuhgmyuWneL5kXE4sa3fnRe8m0SM0&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001781088&ads.channel_code=C52367&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-8b2d-72eb-a25b-a0f559b3d344&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "MBC 라디오 시사",
+    "title": "MBC 라디오 시사",
+    "url": "https://sogne-live.tving.com/o2/v1/019b91f8fad91eb80e79141423fc35/019b91f9d3c1153d78651307e41e29/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MDcsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.pkDZHYibnB-yE7rLG53wijV5MqZx2IjD5SiWf6faB7o&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001771545&ads.channel_code=C52299&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-91f4-7174-819b-e303fcfc10d1&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "JTBC4",
+    "title": "JTBC4",
+    "url": "https://sogne-live.tving.com/o2/v1/019dd2ee3a6f1eb80e7925af014fb7/019dd8e4b0c6153d7865157cdbfbdb/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MDgsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.QvJjGMExmKvlwh1FpsSRD_1zaXV9Ull3jPN85ikDnQQ&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=8000&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001760343&ads.channel_code=C22041&ads.asn=17858&ads.targeting_group=ALL_TOP20&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-9872-74d4-9483-3910745756ba&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "JTBC news NOW",
+    "title": "JTBC news NOW",
+    "url": "https://sogne-live.tving.com/o2/v1/019bf8af365e153d78652a264b9f3f/019bf8afd0fe153d78652a264b9f42/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MTAsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.xuzheAq9oFiJWYGjj1roV9NhpkXYJCTnWzNoRsXXfD4&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001773550&ads.channel_code=C52328&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-a019-7b50-8ca2-3808cb6475f1&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "히스토리",
+    "title": "히스토리",
+    "url": "https://sogne-live.tving.com/v1/ssai/session/01a1e2a5712d153d78652f860f8247/o2/v1/01a25426ad5a150b4817188cc4c442/01a2542f0886153d78651306b75dee/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MTIsInJlcyI6Ii92MS8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.kUcEm7vpV6XpVwaPSHq4W3WCvf_FelueTiNhmFhEogM&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001290850&ads.channel_code=C17341&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-a680-7a07-a181-3c0d9b842187&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "JTBC2",
+    "title": "JTBC2",
+    "url": "https://sogne-live.tving.com/o2/v1/019d6c233d781eb80e796d9bd9cb7/019dd8d54768153d7865157cdbfbd3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MTQsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.d1BKbkVywigPEHsR50gvxZAT809Z3LgIla0TkSgQ0RI&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001795759&ads.channel_code=C15741&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-ae90-7aab-9f20-d34571f8001a&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "공영홈쇼핑",
+    "title": "공영홈쇼핑",
+    "url": "https://sogne-live.tving.com/o2/v1/019ff4743a42153d78653f841a67e3/019ff4758919153d78653f841a67e6/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MTYsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.yhF8jXww-zdbKkqxUuCP1kvfw8IePzlh3EkI3itjqRM&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001789759&ads.channel_code=C52480&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-b537-7af7-82cf-0fd5115811de&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "KBS NEWS 24",
+    "title": "KBS NEWS 24",
+    "url": "https://sogne-live.tving.com/o2/v1/019b91fde7c5153d78651307e41e2a/019b977c8b3a1eb80e79141423fc3b/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MTcsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.odMugzEkDgZrSJ-Z53q_O5whIJS7Kgm14Bm2JnsyMx4&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P10638&ads.channel_code=C52286&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-bb4b-7fad-b82a-2993dcede8d2&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "TV CHOSUN 2",
+    "title": "TV CHOSUN 2",
+    "url": "https://sogne-live.tving.com/o2/v1/019db8e5ba6c153d7865047a0cd7/019dd8e67247153d7865157cdbfbdc/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MTksInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.E_wVKdpc5PP0xjPRhToNVX7hzc8Eqw2CJE545HpRNNk&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P000871440&ads.channel_code=C00585&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-c1e9-71f0-9c90-eef9cc653051&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "MBN NEWS",
+    "title": "MBN NEWS",
+    "url": "https://sogne-live.tving.com/o2/v1/019b8ccb7875153d78653848a01248/019b8cebaab8153d78653848a0124b/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MjEsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.oECMHl8io3eyR0LuaM04BXwWcGzFYz9viGVAC1lpcek&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001698077&ads.channel_code=C52349&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0400&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-c85d-79bc-a207-337da205c2de&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "LIFETIME",
+    "title": "LIFETIME",
+    "url": "https://sogne-live.tving.com/o2/v1/019d668fbfde153d786553381d0db/019d669072be153d786553381d0de/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MjIsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.NFE3AVcxkZDaCxH8s7rPmlu3zZYoREiQpbbDi-WwxGE&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001732684&ads.channel_code=C00611&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-cea6-79d1-bd44-b76c8dcb8d65&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "SBS No.1 뉴스라이브",
+    "title": "SBS No.1 뉴스라이브",
+    "url": "https://sogne-live.tving.com/o2/v1/019b974ed45e153d78651307e41e33/019b97555b3a153d78651307e41e38/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MjQsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.5N18b03__NwYU1sXOwKUYHwqGs9PUHNe7NWyi40-bqM&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P09742&ads.channel_code=C52348&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-d6e3-765a-ae24-0425bbe7a354&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "CJ온스타일 커머스",
+    "title": "CJ온스타일 커머스",
+    "url": "https://sogne-live.tving.com/o2/v1/01a09d5649461eb80e791db1d96010/01a09d564cb3153d78652fe2d086d3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MjYsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.h6xOQ3RePbdQbjB8lMDXjZO1Bw7qeMX9ONCjynD4Wm8&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P000128167&ads.channel_code=C52443&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-dd57-7e08-966d-b6b0270d2f72&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "머니투데이방송",
+    "title": "머니투데이방송",
+    "url": "https://sogne-live.tving.com/o2/v1/019efc4c94c0153d7865103b6d227d/019efc4d11d61eb80e798e4d64155/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MjgsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.xVbWGXIoa9wl9t_8Eq3viiApYy_86LmEwKoZselGTFY&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001792907&ads.channel_code=C52407&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-e36b-7e95-b44a-2b456e1c2e9b&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "MBN 플러스",
+    "title": "MBN 플러스",
+    "url": "https://sogne-live.tving.com/o2/v1/019db8dc792a1eb80e7942932b5c1/019dd8e25eab153d7865157cdbfbda/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MjksInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.xwPTlUxsYcHUpyiM4NCtu9fOWg4DKNTSIBkWYxXmGbw&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P000962404&ads.channel_code=C17142&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0300&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-ea2a-730d-a3c8-2cbafb3165f4&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "YTN2",
+    "title": "YTN2",
+    "url": "https://sogne-live.tving.com/o2/v1/0198ee7226d21eb80e7929b1a2cc44/0198ef058f1b1eb80e7929b1a2cc4a/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MzIsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.t2GdPsbpDSUIQprC4udw8EKVsCkxUBJ6Isduw_cyvTA&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001660116&ads.channel_code=C01101&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-f2ab-7d16-87c5-3983b10b0e20&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "CJ 온스타일+",
+    "title": "CJ 온스타일+",
+    "url": "https://sogne-live.tving.com/o2/v1/019b2b3a6707153d7865286682f0f8/019b2b3ab308153d7865286682f0fb/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MzQsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.7Yr6623F1Byqk5J1eIVr_lJFkd5YGNAAV18rUGGhk-E&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P000168524&ads.channel_code=C00601&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d1-fc53-75ca-ad64-82ae2a6e2a9e&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "매일경제TV",
+    "title": "매일경제TV",
+    "url": "https://sogne-live.tving.com/o2/v1/019a9f9995661eb80e792434d019b9/019a9f99ea39153d786523c23f5e8a/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MzYsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.DWNf-WH6EyssEltYvqmj4WfPOh9XX-Apd3IbCgewP90&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P000058704&ads.channel_code=C03801&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d2-02e1-7ecf-94f1-b35d17d9497d&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "한국경제TV",
+    "title": "한국경제TV",
+    "url": "https://sogne-live.tving.com/o2/v1/019eca2c15ee153d78653cb4bf7bd4/019eca2cc107153d78653cb4bf7bd7/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MzcsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.qydQszTQn7HSMh9gz8aZBrNYqa7wb7kNUkxAzQMNS7Y&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001787294&ads.channel_code=C00595&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d2-0919-7ef2-9b2b-52219fe1c671&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
+    "name": "JTBC news 아카이브",
+    "title": "JTBC news 아카이브",
+    "url": "https://sogne-live.tving.com/o2/v1/019bf8c9bbe7153d78652a264b9f43/019bf8ca0e81153d78652a264b9f46/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4MzksInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.14OvtFUNbSy21USXkWT2aIvyG4RqF5_8vxCv6RB8CoA&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001771942&ads.channel_code=C52300&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d2-0f32-79a8-a20a-4f6fca39043e&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
+  },
+  {
+    "group": "한국",
     "name": "SBS Biz",
     "title": "SBS Biz",
-    "uris": [
-      "https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MTc2NTAsInBhdGgiOiIvc2JzY25iYzEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJkMDU3OGQxZS1lYWE5LTQ3NGMtOWE3Ni01N2Y5ODBiYjU2YzkiLCJpYXQiOjE3OTg2MTA0NTB9.dQCm22_IpKrvuklvfgxt-pzJCBSVizM3PUrQYGOX1l0"
-    ]
+    "url": "https://sogne-live.tving.com/o2/v1/019db8dfd498153d7865047a0cd1/019dd8eb56751eb80e7925af014fc6/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4NDEsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.fhJ9tXwQCkPahd4qf2nXazZLcshHtO4UVV1KIcVo2fU&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001682763&ads.channel_code=C15846&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d2-15cc-7154-971d-99d6485b3cb3&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/MBC드라마넷.png",
-    "name": "MBC드라마넷",
-    "title": "MBC드라마넷",
-    "uris": [
-      "https://dramaottsd.imbc.com/plus_drama_sd/_definst_/drama_sd.stream/chunklist.m3u8?_lsu_sa_=6A212F12E3783094034B35163941D549E5FB3495960A4223346020aA56F63926E9a0035B3082B940C0AD3FB1D4b681D98A175B7C302AE3ABDBAC7F115911256071E766155D014EE7EC3C05E4034CCDFAC4D719F47C53CB9D569CCCF4202E037E317A08A83DAACF1D884515978869457828DC24BD623EC73D4F0AD5B56AA0CBE9&v=3"
-    ]
+    "name": "국회방송(NATV)",
+    "title": "국회방송(NATV)",
+    "url": "https://sogne-live.tving.com/o2/v1/019dd8ed46d61eb80e7925af014fc7/019dd8edc8e7153d7865157cdbfbe1/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4NDMsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.6wBQBEU4F1ONab6GwQzwRrRn_Ft3SC_N_08MGXObUeA&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001646625&ads.channel_code=C51263&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d2-1de3-7926-a309-cf943aff1dc4&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/MBC에브리원.png",
-    "name": "MBC에브리원",
-    "title": "MBC에브리원",
-    "uris": [
-      "https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist.m3u8?_lsu_sa_=6B31F110C31E3CA4FA41657C32F1C14325ED34F5100F3270363095a216F0309616aCA30D3102E74F505E3681E6b3A1FB36374BB5800C82C622D03EE0F3D8775DCD68903E82F91A132804F3DA983A00989DD8CE40C3CA8F34CB713039F485D256988824191309B711FB2602FED26B1811AD9D3013A53EB3C9C923E4E850BF0483&v=3"
-    ]
+    "name": "YTN사이언스",
+    "title": "YTN사이언스",
+    "url": "https://sogne-live.tving.com/o2/v1/019dd8e7befe153d7865157cdbfbdd/019dd8e85ec7153d7865157cdbfbe0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4NDQsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.WR7yRqs5xtgmkAoFDhCr7ikFslcKJnVAKtrj6JCOx9A&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001746957&ads.channel_code=C15347&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d2-2420-7653-9f77-56d3f21d58bf&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/MBC M.png",
-    "name": "MBC M",
-    "title": "MBC M",
-    "uris": [
-      "https://mbcmottsd.imbc.com/plus_mbcm_sd/_definst_/mbcm_sd.stream/chunklist.m3u8?_lsu_sa_=6A51031F53F93A046549C51E3E51364B759037A5B309324C344046aCB6473756D2aE43F039721F48D09D3B11A7b3918C4716DECB3495C6ED89A7304C8263F0FB9EF085DEFCCE3999F8B43580D32D1B45D9D302AC9B44E88B57C5ECF7CA858BDB8568D90CA2585FD5D828380330812575&v=3"
-    ]
+    "name": "MBC 라디오 예능",
+    "title": "MBC 라디오 예능",
+    "url": "https://sogne-live.tving.com/o2/v1/01993225a0e6153d7865262d52263c/0199322631bb1eb80e79267ebeae2a/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4NDYsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.J09RM5FOFuYXQOc9LIdh58Nogz4w7qzJcNPogSKiEhU&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001776738&ads.channel_code=C52379&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d2-2a56-7e5d-b078-49c54f26e4c1&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
   },
   {
     "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/MBC ON.png",
-    "name": "MBC ON",
-    "title": "MBC ON",
-    "uris": [
-      "https://mbconottsd.imbc.com/plus_mbcon_sd/_definst_/mbcon_sd.stream/chunklist.m3u8?_lsu_sa_=6AC1741A93D53B644343351834D14F42A5B43545F20A02F83BA0F9aFD68F318679a8C3823EC24F4C40703821B1bD11A0071FFEB9410D711BAB592EFACDBFF4CA907E31F21D17A3CC3886DD516F47C6874D0A18469B4BD2F57C69403FE47589AEC029A922911010E871756391C8F7334E17C424EDFEBC48334B55D13564DD907D&v=3"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/MBCNET.png",
-    "name": "MBCNET",
-    "title": "MBCNET",
-    "uris": [
-      "https://m-mbcnetlive.imbc.com/mbcnet_onair/_definst_/mbcnet_500k.stream/chunklist.m3u8?_lsu_sa_=6191621F533430C4D74FA5073981624115553FD59E09D27539306AaC86A8329662a793CC3212394720B73BE162b781C3B89AFDE87CBD42AA535B29FD279C6153F2B289BE0894EE60B428528D4734D4BA6C12BE2F03770B05EB79E0D113096668A1BD5751A0C11D1B6A2DFD48A69A5F9E8BDBDA8C37AFAA653AA183ED0B65AE06&v=3"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/아리랑TV.png",
-    "name": "아리랑TV",
-    "title": "아리랑TV",
-    "uris": [
-      "https://epg.pw/stream/f71b00bffdc25476502479870351e7f801879a9b7bbce6bc77332b7f8b0dbd7a.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/TBSTV.png",
-    "name": "TBSTV",
-    "title": "TBSTV",
-    "uris": [
-      "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/ABN.png",
-    "name": "ABN",
-    "title": "ABN",
-    "uris": [
-      "https://vod2.abn.co.kr/IPHONE/abn.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/국민방송.png",
-    "name": "국민방송",
-    "title": "국민방송",
-    "uris": [
-      "https://mlive.ktv.go.kr/live/klive_m.stream/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/방송대학TV.png",
-    "name": "방송대학TV",
-    "title": "방송대학TV",
-    "uris": [
-      "https://live.knou.ac.kr/knou1/live1/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/EBS+1.png",
-    "name": "EBS+1",
-    "title": "EBS+1",
-    "uris": [
-      "https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/EBS+2.png",
-    "name": "EBS+2",
-    "title": "EBS+2",
-    "uris": [
-      "https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/EBS English.png",
-    "name": "EBS English",
-    "title": "EBS English",
-    "uris": [
-      "https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "EBS키즈",
-    "title": "EBS키즈",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/EBS키즈.png",
-    "uris": [
-      "https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "KBS24",
-    "title": "KBS24",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/KBS24.png",
-    "uris": [
-      "https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4Nzg1MDYwfX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=f6D6o3lqwKdVkxf9y5qm~TZYZY-UZ8BY17FmQOR4eOMzUniZ8SiT~MUdW32lkEj2NNmXbKiEvFCFs5lLG3Zym079UPCCLo4HlXkloVabXWh8GndUMR2NR55hoxOQB5jeyM3oH4b5f87MKRLk1KBMggw3FK1zL~tAfBWYeDHMtHcUDMJcgl8UlrdfUeJU7sKrQ6WRe-1Xdn5UmdJhlwc1GQpygER-fY-YAssBeSxpF~lfdU~LuO-EprU6o21SUirJdGAn03pvXqeYuFIjUwnVnJ24qQiMjpUSys8ON~E2RePl48ogPxPeA9uZrPYJRYd8wTMkkxzw96eOPudoWlq1mw__"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "홈&쇼핑",
-    "title": "홈&쇼핑",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/홈&쇼핑.png",
-    "uris": [
-      "https://s34.qtcdn.co.kr/media/liveM3U8/idx/710401216/enc/1728755331/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "CJ 온스타일",
-    "title": "CJ 온스타일",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/CJ 온스타일.png",
-    "uris": [
-      "https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "NS 홈쇼핑",
-    "title": "NS 홈쇼핑",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/NS 홈쇼핑.png",
-    "uris": [
-      "https://shoppstream.nsmall.com/IPHONE/mobile.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "롯데홈쇼핑",
-    "title": "롯데홈쇼핑",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/롯데홈쇼핑.png",
-    "uris": [
-      "https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "현대홈쇼핑",
-    "title": "현대홈쇼핑",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/현대홈쇼핑.png",
-    "uris": [
-      "https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "현대홈쇼핑+",
-    "title": "현대홈쇼핑+",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/현대홈쇼핑+.png",
-    "uris": [
-      "https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "GS SHOP",
-    "title": "GS SHOP",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/GS SHOP.png",
-    "uris": [
-      "https://gstv-gsshop.gsshop.com/gsshop_hd/_definst_/gsshop_hd.stream/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "GS MY SHOP",
-    "title": "GS MY SHOP",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/GS MY SHOP.png",
-    "uris": [
-      "https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "더블유쇼핑",
-    "title": "더블유쇼핑",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/더블유쇼핑.png",
-    "uris": [
-      "https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "신세계 쇼핑",
-    "title": "신세계 쇼핑",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/신세계 쇼핑.png",
-    "uris": [
-      "https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8"
-    ]
-  },
-  {
-    "group": "한국",
-    "name": "쇼핑엔티",
-    "title": "쇼핑엔티",
-    "logo": "https://faagffxa6sskln.github.io/liveTving/ChannelLogo/쇼핑엔티.png",
-    "uris": [
-      "https://live.shoppingntmall.com/live/10011.m3u8"
-    ]
+    "name": "중화TV",
+    "title": "중화TV",
+    "url": "https://sogne-live.tving.com/o2/v1/019ed3e5e210153d78653cb4bf7bd9/019ed3e6c4931eb80e79cd7979dc1/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2NjU4NDcsInJlcyI6Ii9vMi8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OS4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.Me6rFgSEriWxF9uQLVIp_tCJKPBtKxX_8N1c-TnbJeM&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=302188522&ads.program_code=P001774781&ads.channel_code=C00544&ads.asn=17858&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=954dfff0-7686-4dd4-97e1-089ea6584de6&ads.gid=TG_01a2c8d2-304f-749d-bfd9-7ece4d18926b&pf=chrome_2.21.17_hlsjs&sgn.xr=2160&sgn.vc=1%2C2%2C3&sgn.osn=windows&sgn.osv=11&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=159.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com",
+    "source": "tving"
   }
 ]
