@@ -41,7 +41,7 @@
     "name": "EBS1",
     "title": "EBS1",
     "uris": [
-      "https://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8"
+      "https://liveotu.ebs.co.kr/ebs1/onair.smil/chunklist_b2000000.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vbGl2ZW90dS5lYnMuY28ua3IvZWJzMS9vbmFpci5zbWlsLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTk2NzA4ODN9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiMC4wLjAuMC8wIn19fV19&Signature=hQC1i5mtM3TOU8oMOKjVmm123cHM-PoT4WS-njm~Mi9-Amk8mX24IJyByzgwRcivZrUmhTpKoK7sd8A6HCO9mqxVBboc6UzWKDZ7L9f1jWU3669thlpMik5i52Y78Mnhx3I8WEHaUb1GoWdsGQXyT85lMZc5XOYIodY4TteoUfU_&Key-Pair-Id=pub_liveotu.ebs.co.kr"
     ],
     "headers": {
       "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36"
